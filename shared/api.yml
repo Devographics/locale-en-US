@@ -1,0 +1,16 @@
+locale: en-US
+translations:
+  - key: api.welcome.title
+    t: Devographics API
+  - key: api.welcome.graphql_endpoint
+    t: GraphQL Endpoint
+  - key: api.welcome.graphql_endpoint.description
+    t: Send your GraphQL queries to this URL
+  - key: api.welcome.graphiql
+    t: GraphiQL IDE
+  - key: api.welcome.graphiql.description
+    t: Query the API using a web IDE
+  - key: api.welcome.github
+    t: GitHub
+  - key: api.welcome.github.description
+    t: View the API code or leave an issue
